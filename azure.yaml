@@ -1,0 +1,6 @@
+name: tdd-azd-linux-vm-ssh-nsg
+metadata:
+  template: tddazd-linux-vm-ssh-nsg@1.0.0
+infra:
+  provider: bicep
+  path: ./infra
